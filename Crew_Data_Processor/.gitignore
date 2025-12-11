@@ -1,0 +1,36 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+ENV/
+env/
+.venv/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Excel / CSV outputs
+*.xlsx
+*.csv
+
+# Logs
+*.log
+error_log.txt
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# PyCharm / VSCode files
+.idea/
+.vscode/
+
+# ffmpeg binaries (if included in project)
+ffmpeg/
+ffmpeg.exe
